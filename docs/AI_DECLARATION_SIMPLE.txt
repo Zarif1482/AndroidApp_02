@@ -2,9 +2,9 @@
            AI USAGE DECLARATION
 ============================================================
 
-Name: Zarif 
-Student ID: 1482
-Assignment: CSE 489 Assignment L1
+Name: Zarif Tajul Arnob
+Student ID: 22301482
+Assignment: CSE 489 Assignment L2
 Date: March 1, 2026
 
 ------------------------------------------------------------
